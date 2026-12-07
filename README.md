@@ -727,7 +727,7 @@ raw / Pages 负责对外发布**。全程不需要公网 IP、端口、防火墙
 3. 点一次 **Run workflow** 手动跑，等它变绿；去 raw 地址确认 `generated_at` 是北京时间当天；
 4. **（可选）** 仓库 **Settings → Pages → Build and deployment → Source** 选
    `Deploy from a branch` → Branch `gh-pages` / `(root)` → Save，之后可在线看看板；
-5. 把 WorkBuddy 每日自动化提示词里的两个地址换成 A.1 表里的 raw URL，
+5. 把 WorkBuddy 每日自动化提示词里的两个地址换成**本文顶部公告表格**里的 raw URL，
    并把触发时间调到 **09:40 之后**（避开采集排队与 CDN 缓存）；
    直接对 WorkBuddy 说一句「把泡泡玛特日报自动化的地址改成 GitHub 新地址」即可；
 6. 想改采集关键词，只改 `config.json` 并提交，workflow 会因 `config.json` 变更自动跑一次。
