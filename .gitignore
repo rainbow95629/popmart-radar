@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+logs/*.log
+data/radar.db
+data/radar.db-journal
+.DS_Store
+
+# 注意：data/history.jsonl 是跨天历史的唯一持久化载体，必须提交到仓库，
+# 千万不能加进 .gitignore，否则 GitHub Actions 每次都会从空库开始。

@@ -1,0 +1,106 @@
+# 泡泡玛特社媒热度雷达 · 无服务器定时采集与发布
+#
+# 架构：GitHub Actions（定时 + 计算） -> 仓库（历史 + 产出） -> raw / Pages（公开读取）
+# 不再依赖腾讯云或任何常开服务器，也不需要任何 API Key。
+#
+# 时间口径：GitHub Actions 的 schedule 一律按 UTC 解释，北京时间 = UTC + 8。
+# 另外通过 env.TZ 把 runner 的系统时区设为北京时间；代码里 core/clock.py
+# 也做了显式 UTC+8 兜底，三重保证 generated_at 是北京时间。
+#
+# 数据安全：采集失败时「发布前门禁」会拦下提交，公开地址保留上一期，
+# generated_at 不刷新 -> 下游自动化按规则判定「今日数据未就绪」，
+# 绝不用历史数据假装成今日数据，也不用假数据填补。
+
+name: 泡泡玛特雷达 · 采集与发布
+
+on:
+  schedule:
+    - cron: '10 1 * * *'    # 北京时间 09:10
+    - cron: '10 13 * * *'   # 北京时间 21:10
+  workflow_dispatch:        # 手动补跑：仓库 Actions 页 -> Run workflow
+  push:
+    branches: [main]
+    paths:                  # 只在代码变更时触发；产出目录不在列表内，不会自我循环
+      - 'main.py'
+      - 'core/**'
+      - 'collectors/**'
+      - 'scripts/**'
+      - 'config.json'
+      - '.github/workflows/collect.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: popmart-radar-collect
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Shanghai
+  PYTHONUNBUFFERED: '1'
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 准备 Python（核心逻辑零第三方依赖）
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 恢复历史快照到 SQLite
+        run: python3 scripts/history_sync.py --restore
+
+      - name: 环境体检（含 B 站接口连通性，失败不阻断）
+        continue-on-error: true
+        run: python3 main.py --validate
+
+      - name: 真实采集 + 生成看板 / 简报 / data.json
+        continue-on-error: true
+        run: python3 main.py --live
+
+      - name: 发布前门禁（本次没真实采到就不发布）
+        id: gate
+        run: python3 scripts/check_output.py
+
+      - name: 导出历史快照
+        if: steps.gate.outcome == 'success'
+        run: python3 scripts/history_sync.py --export
+
+      - name: 提交产出与历史快照到 main
+        if: steps.gate.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/ data/history.jsonl
+          if git diff --cached --quiet; then
+            echo "本次产出与快照均无变化，跳过提交"
+          else
+            git commit -m "chore(radar): $(date '+%Y-%m-%d %H:%M') 北京时间采集"
+            git push
+          fi
+
+      - name: 发布看板到 gh-pages 分支
+        if: steps.gate.outcome == 'success'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./output
+          publish_branch: gh-pages
+          keep_files: false
+          commit_message: "deploy: dashboard / data.json / report_latest.md"
+
+      - name: 上传本次运行日志
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: radar-logs-${{ github.run_id }}
+          path: logs/
+          if-no-files-found: ignore

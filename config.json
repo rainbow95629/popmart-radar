@@ -1,0 +1,101 @@
+{
+  "brand": "泡泡玛特",
+  "timezone": "Asia/Shanghai",
+  "lookback_days": 60,
+  "top_n_posts": 40,
+
+  "bilibili": {
+    "enabled": true,
+    "brand_keywords": ["泡泡玛特", "POPMART", "Labubu", "拉布布", "THE MONSTERS"],
+    "category_keywords": ["盲盒", "潮玩", "谷子", "手办", "搪胶毛绒"],
+    "pages_per_keyword": 2,
+    "request_interval_sec": 2.0,
+    "max_retries": 3,
+    "timeout_sec": 20
+  },
+
+  "wechat": {
+    "enabled": true,
+    "links_file": "data/manual/wechat_links.json",
+    "reads_file": "data/manual/wechat_reads.csv",
+    "third_party_api": {
+      "enabled": false,
+      "endpoint": "",
+      "api_key": "",
+      "note": "仅当你购买了合规第三方公众号数据服务时填写；字段映射见 collectors/wechat.py"
+    }
+  },
+
+  "xiaohongshu": {
+    "enabled": true,
+    "csv_file": "data/manual/xhs_notes.csv",
+    "third_party_api": {
+      "enabled": false,
+      "endpoint": "",
+      "api_key": "",
+      "note": "仅当你获得小红书开放平台/合规数据服务商授权时填写；字段映射见 collectors/xhs.py"
+    }
+  },
+
+  "products": {
+    "LABUBU / THE MONSTERS": ["labubu", "拉布布", "the monsters", "精灵天团", "zimomo", "大首领", "搪胶拉布布"],
+    "MOLLY": ["molly", "茉莉", "space molly", "mega space molly"],
+    "SKULLPANDA": ["skullpanda", "骷髅熊猫", "sp"],
+    "CRYBABY": ["crybaby", "哭娃"],
+    "DIMOO": ["dimoo", "迪莫"],
+    "HACIPUPU": ["hacipupu", "哈奇普普"],
+    "PUCKY": ["pucky", "毕奇"],
+    "ZSIGA": ["zsiga", "子嘉"],
+    "HIRONO 小野": ["hirono", "小野"],
+    "星星人": ["星星人", "starry", "twinkle twinkle"],
+    "PINO JELLY": ["pino jelly", "皮诺杰利"],
+    "PEACH RIOT 叛桃": ["peach riot", "叛桃"],
+    "小甜豆": ["小甜豆", "sweet bean"],
+    "MEGA 大娃": ["mega", "大娃", "1000%", "400%"],
+    "POP BLOCKS 积木": ["pop blocks", "泡泡玛特积木", "绽朵"]
+  },
+
+  "topics": [
+    "新品", "发售", "补货", "断货", "隐藏款", "抽盒", "开箱", "联名", "限定",
+    "溢价", "黄牛", "二手", "跌价", "涨价", "门店", "旗舰店", "快闪", "海外",
+    "泰国", "欧洲", "北美", "东南亚", "财报", "股价", "会员", "复购", "娃衣",
+    "改娃", "真假", "鉴定", "维权", "直播", "盲盒", "搪胶毛绒", "毛绒", "挂件",
+    "卡牌", "积木", "主题乐园", "pop land", "电影", "动画", "搪胶", "代购", "预售"
+  ],
+
+  "stopwords": [
+    "这个", "那个", "一个", "我们", "你们", "他们", "自己", "什么", "怎么", "还是",
+    "但是", "因为", "所以", "就是", "真的", "可以", "已经", "没有", "不是", "这些",
+    "那些", "大家", "现在", "今天", "时候", "感觉", "视频", "分享", "内容", "官方",
+    "一下", "有点", "非常", "比较", "应该", "可能", "如果", "而且", "然后", "以及",
+    "进行", "对于", "关于", "通过", "开始", "出来", "起来", "看到", "知道", "觉得",
+    "泡泡", "玛特", "bilibili", "https", "http", "com", "www", "html", "em",
+    "the", "and", "for", "with", "from", "this", "that", "you", "are", "not",
+    "but", "all", "one", "out", "new", "how", "why", "what", "get", "can",
+    "its", "has", "had", "was", "were", "will", "just", "more", "very", "off",
+    "官方", "分享", "视频", "合集", "完整版", "字幕", "搬运"
+  ],
+
+  "weights": {
+    "views": 0.05,
+    "likes": 1.0,
+    "comments": 3.0,
+    "collects": 2.0,
+    "shares": 4.0,
+    "danmaku": 0.5
+  },
+
+  "platform_weights": {
+    "bilibili": 1.0,
+    "wechat": 1.0,
+    "xiaohongshu": 1.0
+  },
+
+  "penetration": {
+    "anchor_label": "外部锚点（例：财报披露的中国内地累计注册会员数，单位万人；或第三方调研的品牌渗透率 %）",
+    "anchor_value": null,
+    "anchor_date": null,
+    "anchor_sov": null,
+    "disclaimer": "社媒声量无法直接推算真实品牌渗透率。未填锚点时只输出『相对渗透指数（基准=首日=100）』；填入锚点后输出的是按声量份额线性外推的代理估算值，不是真实渗透率，误差可能很大，禁止直接用于估值模型。"
+  }
+}
