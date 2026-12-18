@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "generated_at": "2026-12-17 22:02:39",
+  "generated_at": "2026-12-18 09:54:10",
   "brand": "泡泡玛特",
   "notes": [
     "[B站] B站关键词「泡泡玛特」获得 40 条原始结果",
@@ -13,16 +13,15 @@
     "[B站] B站关键词「谷子」获得 40 条原始结果",
     "[B站] B站关键词「手办」获得 40 条原始结果",
     "[B站] B站关键词「搪胶毛绒」获得 40 条原始结果",
-    "[B站] B站合计去重 342 条（已过滤 28 条与品牌/品类无关的结果）；平台报告的相关结果总数上限参考值 1000（注意：B站搜索最多返回约1000条，属抽样）",
+    "[B站] B站合计去重 346 条（已过滤 28 条与品牌/品类无关的结果）；平台报告的相关结果总数上限参考值 1000（注意：B站搜索最多返回约1000条，属抽样）",
     "[微信公众号] 公众号共 0 篇，其中 0 篇缺少阅读量（未补录）",
     "[微信公众号] 提示：把文章链接填进 data/manual/wechat_links.json 即可自动提取标题与关键词；格式见 wechat_links.example.json",
     "[小红书] 小红书导入 0 条，其中 0 条无浏览量（属正常，平台不公开）"
   ],
   "errors": [],
   "metrics": {
-    "generated_at": "2026-12-17 22:02:39",
+    "generated_at": "2026-12-18 09:54:10",
     "days": [
-      "2026-10-19",
       "2026-10-20",
       "2026-10-21",
       "2026-10-22",
@@ -81,20 +80,10 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "daily_series": [
-      {
-        "day": "2026-10-19",
-        "posts": 0,
-        "heat": 0.0,
-        "engagement": 0.0,
-        "platform_heat": {
-          "bilibili": 0.0,
-          "wechat": 0.0,
-          "xiaohongshu": 0.0
-        }
-      },
       {
         "day": "2026-10-20",
         "posts": 0,
@@ -252,10 +241,10 @@
       {
         "day": "2026-11-03",
         "posts": 1,
-        "heat": 28.56,
+        "heat": 27.84,
         "engagement": 14.35,
         "platform_heat": {
-          "bilibili": 28.56,
+          "bilibili": 27.84,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -285,10 +274,10 @@
       {
         "day": "2026-11-06",
         "posts": 3,
-        "heat": 99.47,
+        "heat": 96.96,
         "engagement": 188.05,
         "platform_heat": {
-          "bilibili": 99.47,
+          "bilibili": 96.96,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -296,10 +285,10 @@
       {
         "day": "2026-11-07",
         "posts": 1,
-        "heat": 30.68,
+        "heat": 29.91,
         "engagement": 17.8,
         "platform_heat": {
-          "bilibili": 30.68,
+          "bilibili": 29.91,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -318,10 +307,10 @@
       {
         "day": "2026-11-09",
         "posts": 1,
-        "heat": 25.5,
+        "heat": 24.85,
         "engagement": 10.45,
         "platform_heat": {
-          "bilibili": 25.5,
+          "bilibili": 24.85,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -329,10 +318,10 @@
       {
         "day": "2026-11-10",
         "posts": 1,
-        "heat": 25.17,
+        "heat": 24.54,
         "engagement": 10.1,
         "platform_heat": {
-          "bilibili": 25.17,
+          "bilibili": 24.54,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -340,10 +329,10 @@
       {
         "day": "2026-11-11",
         "posts": 1,
-        "heat": 38.19,
+        "heat": 37.23,
         "engagement": 37.55,
         "platform_heat": {
-          "bilibili": 38.19,
+          "bilibili": 37.23,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -351,10 +340,10 @@
       {
         "day": "2026-11-12",
         "posts": 1,
-        "heat": 44.04,
+        "heat": 42.93,
         "engagement": 66.4,
         "platform_heat": {
-          "bilibili": 44.04,
+          "bilibili": 42.93,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -362,10 +351,10 @@
       {
         "day": "2026-11-13",
         "posts": 2,
-        "heat": 73.01,
+        "heat": 71.17,
         "engagement": 85.5,
         "platform_heat": {
-          "bilibili": 73.01,
+          "bilibili": 71.17,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -384,10 +373,10 @@
       {
         "day": "2026-11-15",
         "posts": 1,
-        "heat": 25.54,
+        "heat": 24.9,
         "engagement": 10.5,
         "platform_heat": {
-          "bilibili": 25.54,
+          "bilibili": 24.9,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -395,10 +384,10 @@
       {
         "day": "2026-11-16",
         "posts": 1,
-        "heat": 34.75,
+        "heat": 33.88,
         "engagement": 26.75,
         "platform_heat": {
-          "bilibili": 34.75,
+          "bilibili": 33.88,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -417,10 +406,10 @@
       {
         "day": "2026-11-18",
         "posts": 4,
-        "heat": 113.85,
+        "heat": 110.97,
         "engagement": 123.05,
         "platform_heat": {
-          "bilibili": 113.85,
+          "bilibili": 110.97,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -428,10 +417,10 @@
       {
         "day": "2026-11-19",
         "posts": 3,
-        "heat": 91.32,
+        "heat": 89.02,
         "engagement": 130.4,
         "platform_heat": {
-          "bilibili": 91.32,
+          "bilibili": 89.02,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -439,10 +428,10 @@
       {
         "day": "2026-11-20",
         "posts": 6,
-        "heat": 226.63,
-        "engagement": 292.3,
+        "heat": 221.01,
+        "engagement": 293.0,
         "platform_heat": {
-          "bilibili": 226.63,
+          "bilibili": 221.01,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -450,10 +439,10 @@
       {
         "day": "2026-11-21",
         "posts": 4,
-        "heat": 129.28,
+        "heat": 126.03,
         "engagement": 113.4,
         "platform_heat": {
-          "bilibili": 129.28,
+          "bilibili": 126.03,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -472,10 +461,10 @@
       {
         "day": "2026-11-23",
         "posts": 7,
-        "heat": 253.77,
+        "heat": 247.38,
         "engagement": 382.35,
         "platform_heat": {
-          "bilibili": 253.77,
+          "bilibili": 247.38,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -483,10 +472,10 @@
       {
         "day": "2026-11-24",
         "posts": 3,
-        "heat": 60.36,
-        "engagement": 36.35,
+        "heat": 58.85,
+        "engagement": 36.4,
         "platform_heat": {
-          "bilibili": 60.36,
+          "bilibili": 58.85,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -494,10 +483,10 @@
       {
         "day": "2026-11-25",
         "posts": 3,
-        "heat": 97.9,
+        "heat": 95.43,
         "engagement": 69.8,
         "platform_heat": {
-          "bilibili": 97.9,
+          "bilibili": 95.43,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -505,10 +494,10 @@
       {
         "day": "2026-11-26",
         "posts": 4,
-        "heat": 157.88,
+        "heat": 153.9,
         "engagement": 304.15,
         "platform_heat": {
-          "bilibili": 157.88,
+          "bilibili": 153.9,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -516,10 +505,10 @@
       {
         "day": "2026-11-27",
         "posts": 5,
-        "heat": 200.18,
+        "heat": 195.13,
         "engagement": 509.25,
         "platform_heat": {
-          "bilibili": 200.18,
+          "bilibili": 195.13,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -527,10 +516,10 @@
       {
         "day": "2026-11-28",
         "posts": 7,
-        "heat": 173.23,
-        "engagement": 104.55,
+        "heat": 168.88,
+        "engagement": 104.6,
         "platform_heat": {
-          "bilibili": 173.23,
+          "bilibili": 168.88,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -538,10 +527,10 @@
       {
         "day": "2026-11-29",
         "posts": 5,
-        "heat": 128.53,
-        "engagement": 63.2,
+        "heat": 125.3,
+        "engagement": 63.25,
         "platform_heat": {
-          "bilibili": 128.53,
+          "bilibili": 125.3,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -549,10 +538,10 @@
       {
         "day": "2026-11-30",
         "posts": 5,
-        "heat": 140.95,
-        "engagement": 80.8,
+        "heat": 137.48,
+        "engagement": 81.0,
         "platform_heat": {
-          "bilibili": 140.95,
+          "bilibili": 137.48,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -560,10 +549,10 @@
       {
         "day": "2026-12-01",
         "posts": 8,
-        "heat": 206.31,
-        "engagement": 153.2,
+        "heat": 201.24,
+        "engagement": 153.65,
         "platform_heat": {
-          "bilibili": 206.31,
+          "bilibili": 201.24,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -571,10 +560,10 @@
       {
         "day": "2026-12-02",
         "posts": 12,
-        "heat": 459.24,
-        "engagement": 1976.45,
+        "heat": 447.75,
+        "engagement": 1976.8,
         "platform_heat": {
-          "bilibili": 459.24,
+          "bilibili": 447.75,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -582,10 +571,10 @@
       {
         "day": "2026-12-03",
         "posts": 11,
-        "heat": 455.05,
-        "engagement": 9205.85,
+        "heat": 443.68,
+        "engagement": 9207.0,
         "platform_heat": {
-          "bilibili": 455.05,
+          "bilibili": 443.68,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -593,10 +582,10 @@
       {
         "day": "2026-12-04",
         "posts": 15,
-        "heat": 522.62,
-        "engagement": 1316.95,
+        "heat": 509.48,
+        "engagement": 1317.0,
         "platform_heat": {
-          "bilibili": 522.62,
+          "bilibili": 509.48,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -604,10 +593,10 @@
       {
         "day": "2026-12-05",
         "posts": 49,
-        "heat": 1944.48,
+        "heat": 1895.46,
         "engagement": 10910.9,
         "platform_heat": {
-          "bilibili": 1944.48,
+          "bilibili": 1895.46,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -615,10 +604,10 @@
       {
         "day": "2026-12-06",
         "posts": 111,
-        "heat": 3901.05,
-        "engagement": 14906.4,
+        "heat": 3802.88,
+        "engagement": 14906.85,
         "platform_heat": {
-          "bilibili": 3901.05,
+          "bilibili": 3802.88,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -626,10 +615,10 @@
       {
         "day": "2026-12-07",
         "posts": 129,
-        "heat": 3197.42,
+        "heat": 3116.86,
         "engagement": 27541.45,
         "platform_heat": {
-          "bilibili": 3197.42,
+          "bilibili": 3116.86,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -637,10 +626,10 @@
       {
         "day": "2026-12-08",
         "posts": 202,
-        "heat": 6543.73,
-        "engagement": 29799.1,
+        "heat": 6379.04,
+        "engagement": 29800.15,
         "platform_heat": {
-          "bilibili": 6543.73,
+          "bilibili": 6379.04,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -648,10 +637,10 @@
       {
         "day": "2026-12-09",
         "posts": 293,
-        "heat": 8741.08,
-        "engagement": 27257.15,
+        "heat": 8520.91,
+        "engagement": 27257.5,
         "platform_heat": {
-          "bilibili": 8741.08,
+          "bilibili": 8520.91,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -659,10 +648,10 @@
       {
         "day": "2026-12-10",
         "posts": 293,
-        "heat": 7937.98,
+        "heat": 7737.96,
         "engagement": 23546.9,
         "platform_heat": {
-          "bilibili": 7937.98,
+          "bilibili": 7737.96,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -670,10 +659,10 @@
       {
         "day": "2026-12-11",
         "posts": 290,
-        "heat": 7676.98,
-        "engagement": 22699.6,
+        "heat": 7483.9,
+        "engagement": 22784.5,
         "platform_heat": {
-          "bilibili": 7676.98,
+          "bilibili": 7483.9,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -681,10 +670,10 @@
       {
         "day": "2026-12-12",
         "posts": 318,
-        "heat": 9278.46,
-        "engagement": 33003.3,
+        "heat": 9046.19,
+        "engagement": 33271.55,
         "platform_heat": {
-          "bilibili": 9278.46,
+          "bilibili": 9046.19,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -692,10 +681,10 @@
       {
         "day": "2026-12-13",
         "posts": 304,
-        "heat": 8633.01,
-        "engagement": 32278.8,
+        "heat": 8416.34,
+        "engagement": 32462.45,
         "platform_heat": {
-          "bilibili": 8633.01,
+          "bilibili": 8416.34,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -703,10 +692,10 @@
       {
         "day": "2026-12-14",
         "posts": 300,
-        "heat": 8933.31,
-        "engagement": 32773.6,
+        "heat": 8708.65,
+        "engagement": 32782.05,
         "platform_heat": {
-          "bilibili": 8933.31,
+          "bilibili": 8708.65,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -714,10 +703,10 @@
       {
         "day": "2026-12-15",
         "posts": 285,
-        "heat": 7226.53,
-        "engagement": 12485.2,
+        "heat": 7047.82,
+        "engagement": 12504.7,
         "platform_heat": {
-          "bilibili": 7226.53,
+          "bilibili": 7047.82,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -725,21 +714,32 @@
       {
         "day": "2026-12-16",
         "posts": 285,
-        "heat": 7588.11,
-        "engagement": 16062.9,
+        "heat": 7434.38,
+        "engagement": 16576.35,
         "platform_heat": {
-          "bilibili": 7588.11,
+          "bilibili": 7434.38,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
       },
       {
         "day": "2026-12-17",
-        "posts": 261,
-        "heat": 6528.02,
-        "engagement": 21640.05,
+        "posts": 287,
+        "heat": 7634.67,
+        "engagement": 39697.9,
         "platform_heat": {
-          "bilibili": 6528.02,
+          "bilibili": 7634.67,
+          "wechat": 0.0,
+          "xiaohongshu": 0.0
+        }
+      },
+      {
+        "day": "2026-12-18",
+        "posts": 96,
+        "heat": 2456.3,
+        "engagement": 3458.25,
+        "platform_heat": {
+          "bilibili": 2456.3,
           "wechat": 0.0,
           "xiaohongshu": 0.0
         }
@@ -748,11 +748,11 @@
     "products": [
       {
         "name": "LABUBU / THE MONSTERS",
-        "posts": 286,
-        "heat": 11189.16,
-        "engagement": 97025.8,
+        "posts": 292,
+        "heat": 11102.34,
+        "engagement": 98164.75,
         "by_platform": {
-          "B站": 286
+          "B站": 292
         },
         "series": [
           0.0,
@@ -778,52 +778,52 @@
           0.0,
           0.0,
           0.0,
-          0.0,
-          44.04,
-          0.0,
+          42.93,
           0.0,
           0.0,
           0.0,
           0.0,
-          45.47,
-          76.82,
-          113.04,
-          61.52,
+          0.0,
+          44.32,
+          74.89,
+          110.27,
+          59.97,
           0.0,
           0.0,
-          4.92,
+          4.79,
           0.0,
           0.0,
-          49.54,
-          63.28,
-          113.77,
-          23.92,
-          86.04,
-          320.97,
-          354.89,
-          389.23,
-          1332.08,
-          939.75,
-          720.79,
-          864.8,
-          414.49,
-          532.82,
-          505.56,
-          1172.75,
-          944.13,
-          648.5,
-          456.21,
-          551.96,
-          357.87
+          48.29,
+          61.72,
+          110.92,
+          23.32,
+          83.99,
+          312.88,
+          345.94,
+          379.44,
+          1298.49,
+          916.1,
+          702.63,
+          843.15,
+          404.04,
+          519.39,
+          492.99,
+          1144.71,
+          921.13,
+          632.6,
+          447.56,
+          560.84,
+          471.56,
+          43.48
         ]
       },
       {
         "name": "HIRONO 小野",
-        "posts": 39,
-        "heat": 1196.33,
-        "engagement": 1919.9,
+        "posts": 40,
+        "heat": 1202.54,
+        "engagement": 1960.3,
         "by_platform": {
-          "B站": 39
+          "B站": 40
         },
         "series": [
           0.0,
@@ -860,39 +860,39 @@
           0.0,
           0.0,
           0.0,
+          32.42,
+          35.14,
           0.0,
-          33.26,
-          36.03,
           0.0,
-          0.0,
-          61.17,
-          0.0,
+          59.63,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
-          107.85,
           0.0,
-          23.21,
-          106.43,
-          68.19,
-          33.53,
-          163.85,
-          56.87,
-          73.49,
-          139.97,
-          171.19,
-          42.79,
-          78.5
+          105.14,
+          0.0,
+          22.62,
+          103.78,
+          66.47,
+          32.68,
+          159.72,
+          55.44,
+          71.64,
+          136.43,
+          166.87,
+          43.41,
+          78.77,
+          32.38
         ]
       },
       {
         "name": "SKULLPANDA",
         "posts": 32,
-        "heat": 1047.81,
-        "engagement": 1357.45,
+        "heat": 1022.09,
+        "engagement": 1363.1,
         "by_platform": {
           "B站": 32
         },
@@ -920,9 +920,7 @@
           0.0,
           0.0,
           0.0,
-          0.0,
-          44.04,
-          0.0,
+          42.93,
           0.0,
           0.0,
           0.0,
@@ -932,38 +930,40 @@
           0.0,
           0.0,
           0.0,
-          39.05,
           0.0,
-          70.92,
-          56.66,
-          49.54,
+          38.07,
           0.0,
-          0.0,
-          0.0,
-          0.0,
-          90.75,
+          69.13,
+          55.23,
+          48.29,
           0.0,
           0.0,
-          29.87,
-          58.63,
-          30.6,
-          29.75,
-          94.44,
-          68.37,
-          166.74,
-          34.07,
           0.0,
-          31.94,
-          92.45,
-          59.99,
+          0.0,
+          88.5,
+          0.0,
+          0.0,
+          29.12,
+          57.15,
+          29.83,
+          29.0,
+          92.06,
+          66.64,
+          162.65,
+          33.21,
+          0.0,
+          31.13,
+          90.12,
+          59.03,
+          0.0,
           0.0
         ]
       },
       {
         "name": "MOLLY",
         "posts": 26,
-        "heat": 958.36,
-        "engagement": 1854.95,
+        "heat": 935.56,
+        "engagement": 1861.8,
         "by_platform": {
           "B站": 26
         },
@@ -988,55 +988,55 @@
           0.0,
           0.0,
           0.0,
-          0.0,
-          25.5,
-          0.0,
+          24.85,
           0.0,
           0.0,
-          28.18,
           0.0,
+          27.47,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
-          50.73,
-          44.27,
+          0.0,
+          49.47,
+          43.16,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
-          49.54,
+          48.29,
           0.0,
-          30.05,
-          34.81,
+          29.29,
+          33.99,
           0.0,
-          33.62,
+          32.77,
           0.0,
-          24.89,
-          80.39,
+          24.26,
+          78.37,
           0.0,
-          58.69,
-          40.4,
-          135.39,
-          35.86,
-          116.05,
-          77.86,
+          57.21,
+          39.38,
+          131.97,
+          34.96,
+          113.13,
+          76.66,
           0.0,
           0.0,
-          41.61,
-          50.52,
+          41.05,
+          49.28,
+          0.0,
           0.0
         ]
       },
       {
         "name": "MEGA 大娃",
-        "posts": 19,
-        "heat": 633.7,
-        "engagement": 921.15,
+        "posts": 20,
+        "heat": 639.5,
+        "engagement": 933.0,
         "by_platform": {
-          "B站": 19
+          "B站": 20
         },
         "series": [
           0.0,
@@ -1059,9 +1059,7 @@
           0.0,
           0.0,
           0.0,
-          0.0,
-          25.5,
-          0.0,
+          24.85,
           0.0,
           0.0,
           0.0,
@@ -1071,43 +1069,45 @@
           0.0,
           0.0,
           0.0,
-          50.73,
-          44.27,
+          0.0,
+          49.47,
+          43.16,
           0.0,
           0.0,
           0.0,
           0.0,
-          39.86,
+          38.85,
           0.0,
           0.0,
           0.0,
-          34.81,
-          45.79,
+          33.99,
+          44.65,
           0.0,
           0.0,
           0.0,
-          22.38,
+          21.82,
           0.0,
           0.0,
           0.0,
-          39.98,
-          56.81,
-          19.33,
+          38.97,
+          55.38,
+          18.84,
           0.0,
           0.0,
-          40.29,
-          118.98,
+          39.27,
+          116.47,
           0.0,
-          94.97
+          99.27,
+          14.51
         ]
       },
       {
         "name": "星星人",
-        "posts": 18,
-        "heat": 509.67,
-        "engagement": 684.75,
+        "posts": 21,
+        "heat": 574.84,
+        "engagement": 781.5,
         "by_platform": {
-          "B站": 18
+          "B站": 21
         },
         "series": [
           0.0,
@@ -1137,48 +1137,48 @@
           0.0,
           0.0,
           0.0,
-          0.0,
-          34.75,
-          0.0,
+          33.88,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
-          84.26,
+          0.0,
+          82.14,
           0.0,
           0.0,
           0.0,
           0.0,
-          45.62,
-          14.76,
-          18.47,
-          30.12,
+          44.46,
+          14.38,
+          18.01,
+          29.36,
           0.0,
-          50.54,
-          46.1,
-          0.0,
-          0.0,
-          0.0,
-          38.98,
-          21.07,
-          9.79,
-          0.0,
-          44.1,
+          49.27,
+          44.95,
           0.0,
           0.0,
           0.0,
-          71.11,
-          0.0
+          37.99,
+          20.54,
+          9.54,
+          0.0,
+          42.99,
+          0.0,
+          0.0,
+          0.0,
+          70.11,
+          45.41,
+          31.81
         ]
       },
       {
         "name": "DIMOO",
-        "posts": 14,
-        "heat": 481.45,
-        "engagement": 1161.4,
+        "posts": 15,
+        "heat": 500.36,
+        "engagement": 1181.7,
         "by_platform": {
-          "B站": 14
+          "B站": 15
         },
         "series": [
           0.0,
@@ -1203,51 +1203,51 @@
           0.0,
           0.0,
           0.0,
-          0.0,
-          38.19,
-          0.0,
+          37.23,
           0.0,
           0.0,
-          25.54,
           0.0,
+          24.9,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
-          41.68,
+          0.0,
+          40.63,
           0.0,
           0.0,
           0.0,
-          81.13,
+          79.08,
           0.0,
           0.0,
           0.0,
-          19.0,
-          33.62,
+          18.52,
+          32.77,
           0.0,
           0.0,
           0.0,
           0.0,
-          4.92,
+          4.79,
           0.0,
           0.0,
           0.0,
-          68.1,
+          66.39,
           0.0,
           0.0,
-          31.94,
-          64.55,
-          72.78,
+          31.13,
+          62.92,
+          71.04,
+          30.96,
           0.0
         ]
       },
       {
         "name": "CRYBABY",
         "posts": 13,
-        "heat": 419.54,
-        "engagement": 422.15,
+        "heat": 409.74,
+        "engagement": 425.6,
         "by_platform": {
           "B站": 13
         },
@@ -1275,9 +1275,7 @@
           0.0,
           0.0,
           0.0,
-          0.0,
-          44.04,
-          0.0,
+          42.93,
           0.0,
           0.0,
           0.0,
@@ -1290,25 +1288,27 @@
           0.0,
           0.0,
           0.0,
-          30.79,
-          80.84,
+          0.0,
+          30.02,
+          78.8,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
-          27.18,
-          56.77,
-          25.77,
+          26.5,
+          55.34,
+          25.12,
           0.0,
           0.0,
           0.0,
           0.0,
-          82.5,
-          39.71,
+          80.43,
+          39.47,
           0.0,
-          31.94,
+          31.13,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -1317,8 +1317,8 @@
       {
         "name": "ZSIGA",
         "posts": 8,
-        "heat": 279.59,
-        "engagement": 328.35,
+        "heat": 272.65,
+        "engagement": 329.8,
         "by_platform": {
           "B站": 8
         },
@@ -1346,9 +1346,7 @@
           0.0,
           0.0,
           0.0,
-          0.0,
-          44.04,
-          0.0,
+          42.93,
           0.0,
           0.0,
           0.0,
@@ -1367,20 +1365,22 @@
           0.0,
           0.0,
           0.0,
-          27.67,
           0.0,
-          35.22,
+          26.98,
           0.0,
-          0.0,
-          0.0,
-          0.0,
-          30.74,
-          26.66,
-          51.66,
+          34.33,
           0.0,
           0.0,
           0.0,
-          63.6,
+          0.0,
+          29.96,
+          25.99,
+          50.46,
+          0.0,
+          0.0,
+          0.0,
+          62.0,
+          0.0,
           0.0,
           0.0
         ]
@@ -1388,7 +1388,7 @@
       {
         "name": "HACIPUPU",
         "posts": 1,
-        "heat": 32.13,
+        "heat": 31.32,
         "engagement": 20.6,
         "by_platform": {
           "B站": 1
@@ -1436,8 +1436,8 @@
           0.0,
           0.0,
           0.0,
+          31.32,
           0.0,
-          32.13,
           0.0,
           0.0,
           0.0,
@@ -1460,91 +1460,91 @@
     "keywords": [
       [
         "盲盒",
-        1013
+        1060
       ],
       [
         "开箱",
-        692
+        712
       ],
       [
         "labubu",
-        286
+        292
       ],
       [
         "动画",
-        159
+        171
       ],
       [
         "直播",
-        131
+        146
       ],
       [
         "vlog",
-        103
+        105
       ],
       [
         "拉布布",
-        102
+        105
       ],
       [
         "新品",
-        88
+        93
       ],
       [
         "diy",
-        69
+        70
       ],
       [
         "挂件",
-        64
+        65
       ],
       [
         "毛绒",
-        59
+        60
+      ],
+      [
+        "联名",
+        52
       ],
       [
         "搪胶毛绒",
         51
       ],
       [
-        "联名",
-        50
-      ],
-      [
         "popmart",
-        44
+        45
       ],
       [
         "积木",
-        40
+        42
       ],
       [
         "hirono 小野",
-        39
+        40
       ],
       [
         "小野",
-        35
+        36
+      ],
+      [
+        "youtube",
+        33
       ],
       [
         "skullpanda",
         32
       ],
       [
-        "youtube",
+        "限定",
         31
       ],
       [
         "shf",
-        29
+        30
       ],
       [
         "ubx",
-        29
-      ],
-      [
-        "限定",
-        29
+        30
       ],
       [
         "molly",
@@ -1555,96 +1555,95 @@
         28
       ],
       [
-        "edc",
+        "隐藏款",
         27
       ]
     ],
     "topics": [
       [
         "盲盒",
-        1055
+        1103
       ],
       [
         "开箱",
-        744
+        766
       ],
       [
         "动画",
-        162
+        175
       ],
       [
         "直播",
-        136
+        151
       ],
       [
         "毛绒",
-        111
+        112
       ],
       [
         "新品",
-        94
+        99
       ],
       [
         "挂件",
-        67
+        68
       ],
       [
         "搪胶",
         60
       ],
       [
+        "联名",
+        52
+      ],
+      [
         "搪胶毛绒",
         51
       ],
       [
-        "联名",
-        50
-      ],
-      [
         "积木",
-        40
+        42
       ],
       [
         "限定",
-        31
+        33
+      ],
+      [
+        "发售",
+        29
       ],
       [
         "卡牌",
         29
       ],
       [
-        "发售",
+        "隐藏款",
         27
       ],
       [
-        "隐藏款",
-        25
-      ],
-      [
         "电影",
-        23
+        26
       ],
       [
         "会员",
-        23
+        26
+      ],
+      [
+        "快闪",
+        14
       ],
       [
         "补货",
         14
       ],
       [
-        "快闪",
-        13
-      ],
-      [
         "预售",
-        11
+        13
       ]
     ],
     "sov": {
-      "overall": 0.7,
+      "overall": 0.69,
       "daily": {
-        "2026-10-19": null,
         "2026-10-20": null,
         "2026-10-21": null,
         "2026-10-22": null,
@@ -1676,11 +1675,11 @@
         "2026-11-17": null,
         "2026-11-18": 62.01,
         "2026-11-19": 0.0,
-        "2026-11-20": 76.69,
+        "2026-11-20": 76.73,
         "2026-11-21": 88.94,
         "2026-11-22": null,
         "2026-11-23": 0.0,
-        "2026-11-24": 84.9,
+        "2026-11-24": 84.92,
         "2026-11-25": 0.0,
         "2026-11-26": null,
         "2026-11-27": null,
@@ -1688,7 +1687,7 @@
         "2026-11-29": 100.0,
         "2026-11-30": 100.0,
         "2026-12-01": 38.51,
-        "2026-12-02": 77.82,
+        "2026-12-02": 77.8,
         "2026-12-03": 0.0,
         "2026-12-04": 100.0,
         "2026-12-05": null,
@@ -1703,19 +1702,15 @@
         "2026-12-14": 0.14,
         "2026-12-15": 1.33,
         "2026-12-16": 0.0,
-        "2026-12-17": 0.76
+        "2026-12-17": 0.63,
+        "2026-12-18": 1.03
       },
-      "universe_posts": 2687,
-      "brand_posts": 49,
+      "universe_posts": 2797,
+      "brand_posts": 54,
       "note": "仅 B 站品类关键词搜索抽样口径；分子=抽样中提及品牌/旗下 IP 的内容，分母=品类词抽样全集。品牌词搜索结果只计入热度，不进入 SOV 分母，避免自我强化偏差"
     },
     "penetration": {
       "series": [
-        {
-          "day": "2026-10-19",
-          "index": null,
-          "estimated": null
-        },
         {
           "day": "2026-10-20",
           "index": null,
@@ -2010,6 +2005,11 @@
           "day": "2026-12-17",
           "index": null,
           "estimated": null
+        },
+        {
+          "day": "2026-12-18",
+          "index": null,
+          "estimated": null
         }
       ],
       "anchor_value": null,
@@ -2020,10 +2020,10 @@
     "coverage": [
       {
         "platform": "B站",
-        "posts": 3235,
-        "with_views": 3235,
-        "with_likes": 3235,
-        "heat": 91972.17
+        "posts": 3357,
+        "with_views": 3357,
+        "with_likes": 3357,
+        "heat": 93427.1
       },
       {
         "platform": "微信公众号",
@@ -2040,14 +2040,32 @@
         "heat": 0
       }
     ],
-    "momentum_7d_pct": 70.38,
+    "momentum_7d_pct": 30.32,
     "totals": {
-      "posts": 3235,
-      "heat": 91972.17,
-      "engagement": 320234.85,
+      "posts": 3357,
+      "heat": 93427.1,
+      "engagement": 342834.05,
       "products": 10
     },
     "top_posts": [
+      {
+        "platform": "bilibili",
+        "published_at": "2026-12-17",
+        "title": "【参考信息第687期】扩内需≠短期刺激；拒绝迟到的道歉",
+        "url": "https://www.bilibili.com/video/BV1SimZzSEVs",
+        "views": 101730,
+        "likes": 6522,
+        "comments": 1001,
+        "collects": 1633,
+        "shares": null,
+        "heat": 100.0,
+        "products": [],
+        "keywords": [
+          "二手",
+          "参考信息第687期"
+        ],
+        "metric_note": "B站公开搜索接口｜views=播放量 play；收藏=favorites；评论=review；分享数不可得(留空)"
+      },
       {
         "platform": "bilibili",
         "published_at": "2026-12-07",
@@ -2058,7 +2076,7 @@
         "comments": 77,
         "collects": 1200,
         "shares": null,
-        "heat": 100.0,
+        "heat": 97.48,
         "products": [
           "LABUBU / THE MONSTERS"
         ],
@@ -2080,7 +2098,7 @@
         "comments": 401,
         "collects": 1092,
         "shares": null,
-        "heat": 96.1,
+        "heat": 93.68,
         "products": [],
         "keywords": [
           "盲盒",
@@ -2101,7 +2119,7 @@
         "comments": 73,
         "collects": 2114,
         "shares": null,
-        "heat": 95.0,
+        "heat": 92.61,
         "products": [],
         "keywords": [
           "iphone",
@@ -2121,7 +2139,7 @@
         "comments": 30,
         "collects": 1672,
         "shares": null,
-        "heat": 94.74,
+        "heat": 92.35,
         "products": [
           "LABUBU / THE MONSTERS"
         ],
@@ -2136,12 +2154,12 @@
         "published_at": "2026-12-13",
         "title": "拉布布家庭大揭秘",
         "url": "https://www.bilibili.com/video/BV1opCkzzET8",
-        "views": 63409,
-        "likes": 3611,
+        "views": 65098,
+        "likes": 3694,
         "comments": 59,
-        "collects": 502,
+        "collects": 509,
         "shares": null,
-        "heat": 93.95,
+        "heat": 91.81,
         "products": [
           "LABUBU / THE MONSTERS"
         ],
@@ -2161,7 +2179,7 @@
         "comments": 93,
         "collects": 1643,
         "shares": null,
-        "heat": 92.92,
+        "heat": 90.58,
         "products": [],
         "keywords": [
           "s12",
@@ -2174,12 +2192,12 @@
         "published_at": "2026-12-12",
         "title": "拉布布梦男x2",
         "url": "https://www.bilibili.com/video/BV1JYywzeEwm",
-        "views": 62034,
-        "likes": 2784,
-        "comments": 32,
-        "collects": 300,
+        "views": 63654,
+        "likes": 2879,
+        "comments": 33,
+        "collects": 319,
         "shares": null,
-        "heat": 91.96,
+        "heat": 89.98,
         "products": [
           "LABUBU / THE MONSTERS"
         ],
@@ -2200,7 +2218,7 @@
         "comments": 819,
         "collects": 280,
         "shares": null,
-        "heat": 91.45,
+        "heat": 89.14,
         "products": [],
         "keywords": [
           "开箱",
@@ -2218,7 +2236,7 @@
         "comments": 100,
         "collects": 493,
         "shares": null,
-        "heat": 89.7,
+        "heat": 87.44,
         "products": [],
         "keywords": [],
         "metric_note": "B站公开搜索接口｜views=播放量 play；收藏=favorites；评论=review；分享数不可得(留空)"
@@ -2233,7 +2251,7 @@
         "comments": 236,
         "collects": 1143,
         "shares": null,
-        "heat": 89.35,
+        "heat": 87.1,
         "products": [
           "LABUBU / THE MONSTERS"
         ],
@@ -2244,19 +2262,22 @@
       },
       {
         "platform": "bilibili",
-        "published_at": "2026-12-17",
-        "title": "【参考信息第687期】扩内需≠短期刺激；拒绝迟到的道歉",
-        "url": "https://www.bilibili.com/video/BV1SimZzSEVs",
-        "views": 20339,
-        "likes": 1770,
-        "comments": 314,
-        "collects": 632,
+        "published_at": "2026-12-11",
+        "title": "鹰眼最喜欢拉布布了 开拉布布盲盒送粉丝 主打一个宠粉 结果开出了拉猪猪和一盒大米饭",
+        "url": "https://www.bilibili.com/video/BV1gUCtzxEM6",
+        "views": 36320,
+        "likes": 448,
+        "comments": 21,
+        "collects": 997,
         "shares": null,
-        "heat": 89.21,
-        "products": [],
+        "heat": 85.38,
+        "products": [
+          "LABUBU / THE MONSTERS"
+        ],
         "keywords": [
-          "二手",
-          "参考信息第687期"
+          "labubu",
+          "拉布布",
+          "盲盒"
         ],
         "metric_note": "B站公开搜索接口｜views=播放量 play；收藏=favorites；评论=review；分享数不可得(留空)"
       },
@@ -2270,34 +2291,13 @@
         "comments": 329,
         "collects": 423,
         "shares": null,
-        "heat": 87.57,
+        "heat": 85.36,
         "products": [
           "LABUBU / THE MONSTERS"
         ],
         "keywords": [
           "labubu",
           "拉布布"
-        ],
-        "metric_note": "B站公开搜索接口｜views=播放量 play；收藏=favorites；评论=review；分享数不可得(留空)"
-      },
-      {
-        "platform": "bilibili",
-        "published_at": "2026-12-11",
-        "title": "鹰眼最喜欢拉布布了 开拉布布盲盒送粉丝 主打一个宠粉 结果开出了拉猪猪和一盒大米饭",
-        "url": "https://www.bilibili.com/video/BV1gUCtzxEM6",
-        "views": 35875,
-        "likes": 437,
-        "comments": 21,
-        "collects": 974,
-        "shares": null,
-        "heat": 87.4,
-        "products": [
-          "LABUBU / THE MONSTERS"
-        ],
-        "keywords": [
-          "labubu",
-          "拉布布",
-          "盲盒"
         ],
         "metric_note": "B站公开搜索接口｜views=播放量 play；收藏=favorites；评论=review；分享数不可得(留空)"
       },
@@ -2311,7 +2311,7 @@
         "comments": 20,
         "collects": 665,
         "shares": null,
-        "heat": 87.36,
+        "heat": 85.16,
         "products": [],
         "keywords": [
           "ep01",
@@ -2339,7 +2339,7 @@
         "comments": 39,
         "collects": 142,
         "shares": null,
-        "heat": 86.52,
+        "heat": 84.34,
         "products": [
           "LABUBU / THE MONSTERS"
         ],
@@ -2359,7 +2359,7 @@
         "comments": 243,
         "collects": 207,
         "shares": null,
-        "heat": 86.44,
+        "heat": 84.26,
         "products": [],
         "keywords": [
           "moba"
@@ -2376,7 +2376,7 @@
         "comments": 512,
         "collects": 200,
         "shares": null,
-        "heat": 85.64,
+        "heat": 83.49,
         "products": [],
         "keywords": [
           "探店"
@@ -2393,7 +2393,7 @@
         "comments": 30,
         "collects": 738,
         "shares": null,
-        "heat": 85.39,
+        "heat": 83.24,
         "products": [
           "LABUBU / THE MONSTERS"
         ],
@@ -2413,7 +2413,7 @@
         "comments": 168,
         "collects": 278,
         "shares": null,
-        "heat": 84.78,
+        "heat": 82.64,
         "products": [],
         "keywords": [
           "直播",
@@ -2439,7 +2439,7 @@
         "comments": 41,
         "collects": 564,
         "shares": null,
-        "heat": 83.91,
+        "heat": 81.79,
         "products": [
           "LABUBU / THE MONSTERS"
         ],
@@ -2460,7 +2460,7 @@
         "comments": 110,
         "collects": 236,
         "shares": null,
-        "heat": 83.59,
+        "heat": 81.48,
         "products": [],
         "keywords": [
           "mk43",
@@ -2474,12 +2474,12 @@
         "published_at": "2026-12-12",
         "title": "凌晨在电视台一直拉布布，观察敌人的反应",
         "url": "https://www.bilibili.com/video/BV1udyPz4Ebc",
-        "views": 18944,
-        "likes": 1362,
+        "views": 19359,
+        "likes": 1381,
         "comments": 40,
-        "collects": 179,
+        "collects": 182,
         "shares": null,
-        "heat": 82.99,
+        "heat": 81.07,
         "products": [
           "LABUBU / THE MONSTERS"
         ],
@@ -2500,7 +2500,7 @@
         "comments": 21,
         "collects": 263,
         "shares": null,
-        "heat": 82.66,
+        "heat": 80.58,
         "products": [
           "LABUBU / THE MONSTERS"
         ],
@@ -2519,7 +2519,7 @@
         "comments": 49,
         "collects": 140,
         "shares": null,
-        "heat": 78.88,
+        "heat": 76.9,
         "products": [],
         "keywords": [
           "jnd",
@@ -2538,7 +2538,7 @@
         "comments": 20,
         "collects": 102,
         "shares": null,
-        "heat": 78.34,
+        "heat": 76.36,
         "products": [
           "LABUBU / THE MONSTERS"
         ],
@@ -2557,7 +2557,7 @@
         "comments": 31,
         "collects": 52,
         "shares": null,
-        "heat": 77.69,
+        "heat": 75.73,
         "products": [],
         "keywords": [],
         "metric_note": "B站公开搜索接口｜views=播放量 play；收藏=favorites；评论=review；分享数不可得(留空)"
@@ -2572,7 +2572,7 @@
         "comments": 17,
         "collects": 23,
         "shares": null,
-        "heat": 77.32,
+        "heat": 75.37,
         "products": [
           "LABUBU / THE MONSTERS"
         ],
@@ -2592,7 +2592,7 @@
         "comments": 12,
         "collects": 244,
         "shares": null,
-        "heat": 77.12,
+        "heat": 75.17,
         "products": [
           "LABUBU / THE MONSTERS"
         ],
@@ -2611,7 +2611,7 @@
         "comments": 43,
         "collects": 37,
         "shares": null,
-        "heat": 77.11,
+        "heat": 75.16,
         "products": [],
         "keywords": [],
         "metric_note": "B站公开搜索接口｜views=播放量 play；收藏=favorites；评论=review；分享数不可得(留空)"
@@ -2621,12 +2621,12 @@
         "published_at": "2026-12-16",
         "title": "泡泡玛特创始人王宁个人净资产减少160亿美元",
         "url": "https://www.bilibili.com/video/BV1dkUMzxEmj",
-        "views": 13919,
-        "likes": 553,
-        "comments": 70,
-        "collects": 15,
+        "views": 14303,
+        "likes": 565,
+        "comments": 71,
+        "collects": 16,
         "shares": null,
-        "heat": 76.42,
+        "heat": 74.74,
         "products": [
           "LABUBU / THE MONSTERS"
         ],
@@ -2647,7 +2647,7 @@
         "comments": 141,
         "collects": 131,
         "shares": null,
-        "heat": 76.26,
+        "heat": 74.34,
         "products": [],
         "keywords": [
           "开箱"
@@ -2664,7 +2664,7 @@
         "comments": 72,
         "collects": 41,
         "shares": null,
-        "heat": 76.11,
+        "heat": 74.19,
         "products": [],
         "keywords": [
           "盲盒"
@@ -2681,7 +2681,7 @@
         "comments": 39,
         "collects": 284,
         "shares": null,
-        "heat": 76.01,
+        "heat": 74.1,
         "products": [],
         "keywords": [
           "发售",
@@ -2704,7 +2704,7 @@
         "comments": 123,
         "collects": 119,
         "shares": null,
-        "heat": 75.74,
+        "heat": 73.83,
         "products": [],
         "keywords": [
           "开箱"
@@ -2721,7 +2721,7 @@
         "comments": 25,
         "collects": 54,
         "shares": null,
-        "heat": 75.52,
+        "heat": 73.61,
         "products": [],
         "keywords": [],
         "metric_note": "B站公开搜索接口｜views=播放量 play；收藏=favorites；评论=review；分享数不可得(留空)"
@@ -2736,30 +2736,9 @@
         "comments": 61,
         "collects": 174,
         "shares": null,
-        "heat": 75.42,
+        "heat": 73.52,
         "products": [],
         "keywords": [],
-        "metric_note": "B站公开搜索接口｜views=播放量 play；收藏=favorites；评论=review；分享数不可得(留空)"
-      },
-      {
-        "platform": "bilibili",
-        "published_at": "2026-12-08",
-        "title": "【莴苣某人/暖暖】你们好鸭！我素暖暖痛人（开箱DearNikki谷子）",
-        "url": "https://www.bilibili.com/video/BV1V9CFzEEAA",
-        "views": 11782,
-        "likes": 510,
-        "comments": 21,
-        "collects": 79,
-        "shares": null,
-        "heat": 75.24,
-        "products": [],
-        "keywords": [
-          "直播",
-          "space",
-          "live",
-          "莴苣某人/暖暖",
-          "开箱dearnikki谷子"
-        ],
         "metric_note": "B站公开搜索接口｜views=播放量 play；收藏=favorites；评论=review；分享数不可得(留空)"
       },
       {
@@ -2772,13 +2751,34 @@
         "comments": 1,
         "collects": 128,
         "shares": null,
-        "heat": 75.24,
+        "heat": 73.35,
         "products": [
           "LABUBU / THE MONSTERS"
         ],
         "keywords": [
           "labubu",
           "拉布布"
+        ],
+        "metric_note": "B站公开搜索接口｜views=播放量 play；收藏=favorites；评论=review；分享数不可得(留空)"
+      },
+      {
+        "platform": "bilibili",
+        "published_at": "2026-12-08",
+        "title": "【莴苣某人/暖暖】你们好鸭！我素暖暖痛人（开箱DearNikki谷子）",
+        "url": "https://www.bilibili.com/video/BV1V9CFzEEAA",
+        "views": 11782,
+        "likes": 510,
+        "comments": 21,
+        "collects": 79,
+        "shares": null,
+        "heat": 73.34,
+        "products": [],
+        "keywords": [
+          "直播",
+          "space",
+          "live",
+          "莴苣某人/暖暖",
+          "开箱dearnikki谷子"
         ],
         "metric_note": "B站公开搜索接口｜views=播放量 play；收藏=favorites；评论=review；分享数不可得(留空)"
       },
@@ -2792,7 +2792,7 @@
         "comments": 12,
         "collects": 291,
         "shares": null,
-        "heat": 75.15,
+        "heat": 73.26,
         "products": [],
         "keywords": [
           "kigurumi"
@@ -2809,7 +2809,7 @@
         "comments": 34,
         "collects": 122,
         "shares": null,
-        "heat": 74.96,
+        "heat": 73.07,
         "products": [],
         "keywords": [
           "盲盒",
